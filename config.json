@@ -1,0 +1,228 @@
+{
+  "company": {
+    "name": "DCPE ERP",
+    "tagline": "Solutions",
+    "description": "Enterprise Resource Planning System",
+    "version": "1.0.0",
+    "yearFounded": 2026
+  },
+  "theme": {
+    "colors": {
+      "primary": "#2563eb",
+      "secondary": "#64748b",
+      "success": "#10b981",
+      "warning": "#f59e0b",
+      "danger": "#ef4444",
+      "lightBg": "#f8fafc",
+      "white": "#ffffff",
+      "dark": "#1e293b",
+      "borderColor": "#e2e8f0",
+      "textColor": "#334155"
+    },
+    "gradients": {
+      "sidebar": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "accountCard": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+    }
+  },
+  "modules": {
+    "dashboard": {
+      "enabled": true,
+      "icon": "📊",
+      "name": "Dashboard",
+      "description": "Overview of business metrics and analytics",
+      "defaultPage": true
+    },
+    "inventory": {
+      "enabled": true,
+      "icon": "📦",
+      "name": "Inventory",
+      "description": "Product and stock management",
+      "features": [
+        "product-list",
+        "add-product",
+        "edit-product",
+        "delete-product",
+        "stock-alerts"
+      ]
+    },
+    "sales": {
+      "enabled": true,
+      "icon": "💰",
+      "name": "Sales",
+      "description": "Sales and invoice management",
+      "features": [
+        "invoice-list",
+        "create-invoice",
+        "payment-tracking",
+        "customer-list"
+      ]
+    },
+    "purchases": {
+      "enabled": true,
+      "icon": "🛒",
+      "name": "Purchases",
+      "description": "Purchase orders and vendor management",
+      "features": [
+        "po-list",
+        "create-po",
+        "vendor-list",
+        "delivery-tracking"
+      ]
+    },
+    "accounts": {
+      "enabled": true,
+      "icon": "📈",
+      "name": "Accounts",
+      "description": "Financial management and reporting",
+      "features": [
+        "balance-sheet",
+        "transaction-log",
+        "account-management",
+        "financial-reports"
+      ]
+    },
+    "employees": {
+      "enabled": true,
+      "icon": "👥",
+      "name": "Employees",
+      "description": "Employee directory and HR management",
+      "features": [
+        "employee-list",
+        "add-employee",
+        "department-view",
+        "salary-management"
+      ]
+    },
+    "reports": {
+      "enabled": true,
+      "icon": "📋",
+      "name": "Reports",
+      "description": "Business reports and analytics",
+      "features": [
+        "sales-report",
+        "inventory-report",
+        "financial-report",
+        "purchase-report",
+        "custom-report"
+      ]
+    }
+  },
+  "user": {
+    "defaultUsername": "admin",
+    "defaultEmail": "admin@dcpeerp.com",
+    "defaultRole": "Administrator",
+    "avatar": "assets/img/avatar.png"
+  },
+  "notifications": {
+    "enableNotifications": true,
+    "defaultTimeout": 3000,
+    "position": "top-right"
+  },
+  "pagination": {
+    "itemsPerPage": 10,
+    "maxPages": 10
+  },
+  "search": {
+    "enableSearch": true,
+    "minChars": 2,
+    "debounceDelay": 300
+  },
+  "dateFormat": "YYYY-MM-DD",
+  "currency": {
+    "symbol": "₹",
+    "code": "INR",
+    "position": "left"
+  },
+  "api": {
+    "baseUrl": "http://localhost:3000",
+    "endpoints": {
+      "products": "/api/products",
+      "sales": "/api/sales",
+      "purchases": "/api/purchases",
+      "accounts": "/api/accounts",
+      "employees": "/api/employees",
+      "reports": "/api/reports",
+      "auth": "/api/auth"
+    },
+    "timeout": 30000,
+    "retryAttempts": 3
+  },
+  "features": {
+    "darkMode": false,
+    "multiLanguage": false,
+    "offlineMode": false,
+    "advancedCharts": false,
+    "pdfExport": false,
+    "emailNotifications": false,
+    "smsNotifications": false,
+    "roleBasedAccess": false,
+    "auditLogs": false,
+    "backupRestore": false
+  },
+  "security": {
+    "requireLogin": false,
+    "sessionTimeout": 1800000,
+    "enforceHTTPS": false,
+    "enableCSRF": false,
+    "passwordPolicy": {
+      "minLength": 8,
+      "requireNumbers": true,
+      "requireSymbols": true,
+      "requireUppercase": true
+    }
+  },
+  "categories": {
+    "products": [
+      "Electronics",
+      "Clothing",
+      "Food",
+      "Furniture",
+      "Supplies",
+      "Services"
+    ],
+    "departments": [
+      "Sales",
+      "HR",
+      "IT",
+      "Finance",
+      "Operations",
+      "Marketing"
+    ]
+  },
+  "statuses": {
+    "orders": [
+      "Pending",
+      "Confirmed",
+      "Shipped",
+      "Delivered",
+      "Cancelled",
+      "Returned"
+    ],
+    "payments": [
+      "Pending",
+      "Partial",
+      "Completed",
+      "Overdue",
+      "Cancelled"
+    ],
+    "employees": [
+      "Active",
+      "Inactive",
+      "On Leave",
+      "Terminated"
+    ]
+  },
+  "charts": {
+    "salesChart": {
+      "type": "bar",
+      "title": "Sales Overview",
+      "showLegend": true,
+      "responsive": true
+    },
+    "inventoryChart": {
+      "type": "pie",
+      "title": "Inventory Status",
+      "showLegend": true
+    }
+  }
+}

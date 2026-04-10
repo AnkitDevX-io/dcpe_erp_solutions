@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DCPE ERP Solutions - Dashboard</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h1>DCPE ERP</h1>
+                <p>Solutions</p>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#dashboard" class="nav-link active" data-page="dashboard"><i class="icon">📊</i> Dashboard</a></li>
+                    <li><a href="#inventory" class="nav-link" data-page="inventory"><i class="icon">📦</i> Inventory</a></li>
+                    <li><a href="#sales" class="nav-link" data-page="sales"><i class="icon">💰</i> Sales</a></li>
+                    <li><a href="#purchases" class="nav-link" data-page="purchases"><i class="icon">🛒</i> Purchases</a></li>
+                    <li><a href="#accounts" class="nav-link" data-page="accounts"><i class="icon">📈</i> Accounts</a></li>
+                    <li><a href="#employees" class="nav-link" data-page="employees"><i class="icon">👥</i> Employees</a></li>
+                    <li><a href="#reports" class="nav-link" data-page="reports"><i class="icon">📋</i> Reports</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <button class="logout-btn">Logout</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Header/Navbar -->
+            <header class="top-header">
+                <div class="header-left">
+                    <button class="menu-toggle" id="menuToggle">☰</button>
+                    <h2 id="pageTitle">Dashboard</h2>
+                </div>
+                <div class="header-right">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search..." class="search-input">
+                    </div>
+                    <div class="user-profile">
+                        <img src="assets/img/avatar.png" alt="User Avatar" class="avatar">
+                        <div class="user-info">
+                            <p class="user-name">John Doe</p>
+                            <p class="user-role">Administrator</p>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Page Content -->
+            <div class="page-content">
+                <!-- Dashboard Page -->
+                <div id="dashboard" class="page active">
+                    <div class="dashboard-header">
+                        <h3>Welcome to DCPE ERP Solutions</h3>
+                        <p>Your business management system</p>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon inventory">📦</div>
+                            <div class="stat-details">
+                                <h4>Total Inventory</h4>
+                                <p class="stat-value">2,547</p>
+                                <span class="stat-change positive">↑ 12% increase</span>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-icon sales">💰</div>
+                            <div class="stat-details">
+                                <h4>Sales This Month</h4>
+                                <p class="stat-value">₹45,320</p>
+                                <span class="stat-change positive">↑ 23% increase</span>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-icon purchases">🛒</div>
+                            <div class="stat-details">
+                                <h4>Total Purchases</h4>
+                                <p class="stat-value">₹28,150</p>
+                                <span class="stat-change negative">↓ 5% decrease</span>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-icon accounts">📈</div>
+                            <div class="stat-details">
+                                <h4>Account Balance</h4>
+                                <p class="stat-value">₹125,680</p>
+                                <span class="stat-change positive">↑ 8% increase</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-grid">
+                        <div class="chart-container">
+                            <h4>Sales Overview</h4>
+                            <canvas id="salesChart" width="400" height="200"></canvas>
+                        </div>
+                        <div class="chart-container">
+                            <h4>Inventory Status</h4>
+                            <canvas id="inventoryChart" width="400" height="200"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="recent-activity">
+                        <h4>Recent Transactions</h4>
+                        <table class="activity-table">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Type</th>
+                                    <th>Description</th>
+                                    <th>Amount</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>2026-04-11</td>
+                                    <td>Sale</td>
+                                    <td>Product ABC - Invoice #1001</td>
+                                    <td>₹5,200</td>
+                                    <td><span class="badge success">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>2026-04-10</td>
+                                    <td>Purchase</td>
+                                    <td>Raw Material Order - PO #202</td>
+                                    <td>₹8,500</td>
+                                    <td><span class="badge pending">Pending</span></td>
+                                </tr>
+                                <tr>
+                                    <td>2026-04-09</td>
+                                    <td>Return</td>
+                                    <td>Product XYZ - Return #45</td>
+                                    <td>₹1,200</td>
+                                    <td><span class="badge warning">Processing</span></td>
+                                </tr>
+                                <tr>
+                                    <td>2026-04-08</td>
+                                    <td>Sale</td>
+                                    <td>Bulk Order - Invoice #1000</td>
+                                    <td>₹12,000</td>
+                                    <td><span class="badge success">Completed</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Inventory Page -->
+                <div id="inventory" class="page">
+                    <div class="page-header">
+                        <h3>Inventory Management</h3>
+                        <button class="btn btn-primary" id="addProductBtn">+ Add Product</button>
+                    </div>
+
+                    <div class="filters">
+                        <input type="text" placeholder="Search products..." class="filter-input">
+                        <select class="filter-select">
+                            <option>All Categories</option>
+                            <option>Electronics</option>
+                            <option>Clothing</option>
+                            <option>Food</option>
+                        </select>
+                        <select class="filter-select">
+                            <option>All Status</option>
+                            <option>In Stock</option>
+                            <option>Low Stock</option>
+                            <option>Out of Stock</option>
+                        </select>
+                    </div>
+
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Product ID</th>
+                                <th>Product Name</th>
+                                <th>Category</th>
+                                <th>Quantity</th>
+                                <th>Unit Price</th>
+                                <th>Total Value</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>P001</td>
+                                <td>Laptop Pro 15</td>
+                                <td>Electronics</td>
+                                <td>45</td>
+                                <td>₹95,000</td>
+                                <td>₹4,275,000</td>
+                                <td><span class="badge success">In Stock</span></td>
+                                <td><button class="btn-icon">✏️</button> <button class="btn-icon">🗑️</button></td>
+                            </tr>
+                            <tr>
+                                <td>P002</td>
+                                <td>Wireless Mouse</td>
+                                <td>Electronics</td>
+                                <td>12</td>
+                                <td>₹1,200</td>
+                                <td>₹14,400</td>
+                                <td><span class="badge warning">Low Stock</span></td>
+                                <td><button class="btn-icon">✏️</button> <button class="btn-icon">🗑️</button></td>
+                            </tr>
+                            <tr>
+                                <td>P003</td>
+                                <td>Office Chair</td>
+                                <td>Furniture</td>
+                                <td>0</td>
+                                <td>₹8,500</td>
+                                <td>₹0</td>
+                                <td><span class="badge danger">Out of Stock</span></td>
+                                <td><button class="btn-icon">✏️</button> <button class="btn-icon">🗑️</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Sales Page -->
+                <div id="sales" class="page">
+                    <div class="page-header">
+                        <h3>Sales Management</h3>
+                        <button class="btn btn-primary" id="newSaleBtn">+ New Sale</button>
+                    </div>
+
+                    <div class="filters">
+                        <input type="date" class="filter-input">
+                        <input type="date" class="filter-input">
+                        <select class="filter-select">
+                            <option>All Statuses</option>
+                            <option>Completed</option>
+                            <option>Pending</option>
+                            <option>Cancelled</option>
+                        </select>
+                    </div>
+
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Invoice #</th>
+                                <th>Customer</th>
+                                <th>Date</th>
+                                <th>Items</th>
+                                <th>Total Amount</th>
+                                <th>Paid Amount</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>INV-1001</td>
+                                <td>ABC Corporation</td>
+                                <td>2026-04-11</td>
+                                <td>5</td>
+                                <td>₹25,500</td>
+                                <td>₹25,500</td>
+                                <td><span class="badge success">Completed</span></td>
+                                <td><button class="btn-icon">👁️</button> <button class="btn-icon">🗑️</button></td>
+                            </tr>
+                            <tr>
+                                <td>INV-1000</td>
+                                <td>XYZ Traders</td>
+                                <td>2026-04-10</td>
+                                <td>3</td>
+                                <td>₹15,200</td>
+                                <td>₹7,600</td>
+                                <td><span class="badge pending">Pending</span></td>
+                                <td><button class="btn-icon">👁️</button> <button class="btn-icon">🗑️</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Purchases Page -->
+                <div id="purchases" class="page">
+                    <div class="page-header">
+                        <h3>Purchases Management</h3>
+                        <button class="btn btn-primary" id="newPurchaseBtn">+ New Purchase</button>
+                    </div>
+
+                    <div class="filters">
+                        <input type="date" class="filter-input">
+                        <input type="date" class="filter-input">
+                        <select class="filter-select">
+                            <option>All Vendors</option>
+                            <option>Vendor A</option>
+                            <option>Vendor B</option>
+                        </select>
+                    </div>
+
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>PO #</th>
+                                <th>Vendor</th>
+                                <th>Date</th>
+                                <th>Items</th>
+                                <th>Total Amount</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>PO-202</td>
+                                <td>Tech Suppliers Inc</td>
+                                <td>2026-04-10</td>
+                                <td>10</td>
+                                <td>₹85,000</td>
+                                <td><span class="badge warning">Pending Delivery</span></td>
+                                <td><button class="btn-icon">👁️</button> <button class="btn-icon">🗑️</button></td>
+                            </tr>
+                            <tr>
+                                <td>PO-201</td>
+                                <td>Global Trading Co</td>
+                                <td>2026-04-08</td>
+                                <td>15</td>
+                                <td>₹120,000</td>
+                                <td><span class="badge success">Received</span></td>
+                                <td><button class="btn-icon">👁️</button> <button class="btn-icon">🗑️</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Accounts Page -->
+                <div id="accounts" class="page">
+                    <div class="page-header">
+                        <h3>Accounts & Finance</h3>
+                        <button class="btn btn-primary" id="newTransactionBtn">+ New Transaction</button>
+                    </div>
+
+                    <div class="accounts-summary">
+                        <div class="account-card">
+                            <h4>Total Assets</h4>
+                            <p class="account-amount">₹5,45,000</p>
+                        </div>
+                        <div class="account-card">
+                            <h4>Total Liabilities</h4>
+                            <p class="account-amount">₹1,20,000</p>
+                        </div>
+                        <div class="account-card">
+                            <h4>Equity</h4>
+                            <p class="account-amount">₹4,25,000</p>
+                        </div>
+                        <div class="account-card">
+                            <h4>Cash Balance</h4>
+                            <p class="account-amount">₹2,50,000</p>
+                        </div>
+                    </div>
+
+                    <div class="filters">
+                        <select class="filter-select">
+                            <option>All Accounts</option>
+                            <option>Bank</option>
+                            <option>Cash</option>
+                            <option>Receivables</option>
+                        </select>
+                        <input type="date" class="filter-input">
+                        <input type="date" class="filter-input">
+                    </div>
+
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Transaction ID</th>
+                                <th>Account</th>
+                                <th>Type</th>
+                                <th>Description</th>
+                                <th>Debit</th>
+                                <th>Credit</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>TXN-5001</td>
+                                <td>Bank Account</td>
+                                <td>Deposit</td>
+                                <td>Sales Revenue - INV-1001</td>
+                                <td>₹25,500</td>
+                                <td>-</td>
+                                <td>2026-04-11</td>
+                                <td><span class="badge success">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>TXN-5000</td>
+                                <td>Cash</td>
+                                <td>Withdrawal</td>
+                                <td>Petty Cash Expense</td>
+                                <td>-</td>
+                                <td>₹3,500</td>
+                                <td>2026-04-10</td>
+                                <td><span class="badge success">Completed</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Employees Page -->
+                <div id="employees" class="page">
+                    <div class="page-header">
+                        <h3>Employee Management</h3>
+                        <button class="btn btn-primary" id="addEmployeeBtn">+ Add Employee</button>
+                    </div>
+
+                    <div class="filters">
+                        <input type="text" placeholder="Search employees..." class="filter-input">
+                        <select class="filter-select">
+                            <option>All Departments</option>
+                            <option>Sales</option>
+                            <option>HR</option>
+                            <option>IT</option>
+                            <option>Finance</option>
+                        </select>
+                    </div>
+
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Employee ID</th>
+                                <th>Name</th>
+                                <th>Position</th>
+                                <th>Department</th>
+                                <th>Email</th>
+                                <th>Joining Date</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>EMP-001</td>
+                                <td>Rajesh Kumar</td>
+                                <td>Sales Manager</td>
+                                <td>Sales</td>
+                                <td>rajesh@company.com</td>
+                                <td>2023-06-15</td>
+                                <td><span class="badge success">Active</span></td>
+                                <td><button class="btn-icon">✏️</button> <button class="btn-icon">🗑️</button></td>
+                            </tr>
+                            <tr>
+                                <td>EMP-002</td>
+                                <td>Priya Sharma</td>
+                                <td>HR Specialist</td>
+                                <td>HR</td>
+                                <td>priya@company.com</td>
+                                <td>2022-08-20</td>
+                                <td><span class="badge success">Active</span></td>
+                                <td><button class="btn-icon">✏️</button> <button class="btn-icon">🗑️</button></td>
+                            </tr>
+                            <tr>
+                                <td>EMP-003</td>
+                                <td>Amit Singh</td>
+                                <td>IT Technician</td>
+                                <td>IT</td>
+                                <td>amit@company.com</td>
+                                <td>2024-01-10</td>
+                                <td><span class="badge success">Active</span></td>
+                                <td><button class="btn-icon">✏️</button> <button class="btn-icon">🗑️</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Reports Page -->
+                <div id="reports" class="page">
+                    <div class="page-header">
+                        <h3>Reports</h3>
+                        <button class="btn btn-primary" id="generateReportBtn">+ Generate Report</button>
+                    </div>
+
+                    <div class="reports-grid">
+                        <div class="report-card">
+                            <h4>Sales Report</h4>
+                            <p>Monthly sales analysis and trends</p>
+                            <button class="btn btn-secondary">View Report</button>
+                        </div>
+                        <div class="report-card">
+                            <h4>Inventory Report</h4>
+                            <p>Stock levels and movements</p>
+                            <button class="btn btn-secondary">View Report</button>
+                        </div>
+                        <div class="report-card">
+                            <h4>Financial Report</h4>
+                            <p>Balance sheet and P&L statement</p>
+                            <button class="btn btn-secondary">View Report</button>
+                        </div>
+                        <div class="report-card">
+                            <h4>Purchase Report</h4>
+                            <p>Vendor performance and expenses</p>
+                            <button class="btn btn-secondary">View Report</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal for adding products -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Add New Product</h3>
+            <form id="productForm">
+                <div class="form-group">
+                    <label>Product Name</label>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <label>Category</label>
+                    <select required>
+                        <option>Electronics</option>
+                        <option>Clothing</option>
+                        <option>Food</option>
+                        <option>Furniture</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Unit Price (₹)</label>
+                    <input type="number" required>
+                </div>
+                <div class="form-group">
+                    <label>Quantity</label>
+                    <input type="number" required>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Add Product</button>
+                    <button type="button" class="btn btn-secondary" onclick="closeModal()">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DCPE ERP - Quick Start Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+
+        .section h3 {
+            color: #764ba2;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        .section p {
+            margin-bottom: 10px;
+            color: #555;
+        }
+
+        .section ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        .section li {
+            margin-bottom: 8px;
+        }
+
+        .steps {
+            background: #f8f9fa;
+            padding: 20px;
+            border-left: 4px solid #667eea;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+
+        .steps ol {
+            margin-left: 20px;
+        }
+
+        .steps li {
+            margin-bottom: 10px;
+        }
+
+        .code-block {
+            background: #1e1e1e;
+            color: #d4d4d4;
+            padding: 15px;
+            border-radius: 4px;
+            overflow-x: auto;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+            line-height: 1.4;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .feature-card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .feature-card h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .feature-card p {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .button {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 20px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            transition: transform 0.3s ease;
+        }
+
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+        }
+
+        footer {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .highlight {
+            background: #fff3cd;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        table th,
+        table td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        table th {
+            background: #f8f9fa;
+            font-weight: 600;
+            color: #667eea;
+        }
+
+        table tr:hover {
+            background: #f8f9fa;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 DCPE ERP Solutions</h1>
+            <p>Quick Start Guide & Features Overview</p>
+        </header>
+
+        <div class="content">
+            <!-- Getting Started -->
+            <div class="section">
+                <h2>🎯 Getting Started</h2>
+                <p>Follow these simple steps to get your ERP system up and running:</p>
+                
+                <div class="steps">
+                    <ol>
+                        <li><strong>Open the Application:</strong> Simply open <span class="highlight">index.html</span> in your web browser</li>
+                        <li><strong>Explore the Dashboard:</strong> Start with the dashboard to see an overview of your business</li>
+                        <li><strong>Navigate Modules:</strong> Use the sidebar menu to explore different sections</li>
+                        <li><strong>Add Sample Data:</strong> Click "Add Product" or other action buttons to get familiar with the system</li>
+                        <li><strong>Connect Backend:</strong> Integrate with your backend API (optional)</li>
+                    </ol>
+                </div>
+            </div>
+
+            <!-- Main Features -->
+            <div class="section">
+                <h2>✨ Main Features</h2>
+                
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <h4>📊 Dashboard</h4>
+                        <p>Overview of key metrics, charts, and recent transactions at a glance</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>📦 Inventory</h4>
+                        <p>Complete stock management with product tracking and status monitoring</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>💰 Sales</h4>
+                        <p>Manage invoices, customers, and track sales revenue</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>🛒 Purchases</h4>
+                        <p>Handle purchase orders, vendor management, and delivery tracking</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>📈 Accounts</h4>
+                        <p>Financial management with transaction logging and balance tracking</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>👥 Employees</h4>
+                        <p>Employee directory, departments, and personnel management</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- File Structure -->
+            <div class="section">
+                <h2>📁 File Structure</h2>
+                <div class="code-block">frontend/
+├── index.html              # Main application file
+├── README.md              # Full documentation
+├── QUICKSTART.html        # This file
+├── config.json            # Configuration (optional)
+└── assets/
+    ├── css/
+    │   └── style.css      # All styling
+    ├── js/
+    │   └── app.js         # All functionality
+    └── img/
+        └── avatar.png     # User avatar</div>
+            </div>
+
+            <!-- How to Use -->
+            <div class="section">
+                <h2>📝 How to Use Each Module</h2>
+
+                <h3>Inventory Management</h3>
+                <ul>
+                    <li>View all products in the inventory table</li>
+                    <li>Click "+ Add Product" to add new items</li>
+                    <li>Use filters to search by category or stock status</li>
+                    <li>Edit or delete products using action buttons</li>
+                </ul>
+
+                <h3>Sales Module</h3>
+                <ul>
+                    <li>Track all sales invoices and transactions</li>
+                    <li>Click "+ New Sale" to create an invoice</li>
+                    <li>Filter by date range and payment status</li>
+                    <li>View total sales and payment information</li>
+                </ul>
+
+                <h3>Purchase Management</h3>
+                <ul>
+                    <li>Manage purchase orders from vendors</li>
+                    <li>Track delivery status of orders</li>
+                    <li>Filter by vendor or delivery status</li>
+                    <li>Create new purchase orders easily</li>
+                </ul>
+
+                <h3>Financial Accounts</h3>
+                <ul>
+                    <li>View comprehensive financial summary</li>
+                    <li>Track all transactions (debit/credit)</li>
+                    <li>Manage multiple accounts (bank, cash, etc.)</li>
+                    <li>Generate financial reports</li>
+                </ul>
+
+                <h3>Employee Management</h3>
+                <ul>
+                    <li>Maintain employee directory</li>
+                    <li>Organize by departments</li>
+                    <li>Track employee contact information</li>
+                    <li>Monitor employee status</li>
+                </ul>
+
+                <h3>Reports</h3>
+                <ul>
+                    <li>Generate sales reports</li>
+                    <li>View inventory status</li>
+                    <li>Financial statements</li>
+                    <li>Purchase analysis</li>
+                </ul>
+            </div>
+
+            <!-- Keyboard Shortcuts -->
+            <div class="section">
+                <h2>⌨️ Keyboard Shortcuts</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Shortcut</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="highlight">Ctrl + K</span> / <span class="highlight">Cmd + K</span></td>
+                            <td>Focus on search bar</td>
+                        </tr>
+                        <tr>
+                            <td><span class="highlight">Esc</span></td>
+                            <td>Close modal dialogs</td>
+                        </tr>
+                        <tr>
+                            <td><span class="highlight">Enter</span></td>
+                            <td>Submit form in modal</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Customization -->
+            <div class="section">
+                <h2>🎨 Customization Guide</h2>
+
+                <h3>Change Company Name & Logo</h3>
+                <p>Edit the logo section in index.html:</p>
+                <div class="code-block">&lt;div class="logo"&gt;
+    &lt;h1&gt;Your Company Name&lt;/h1&gt;
+    &lt;p&gt;Tagline Here&lt;/p&gt;
+&lt;/div&gt;</div>
+
+                <h3>Change Color Theme</h3>
+                <p>Edit the CSS variables in assets/css/style.css:</p>
+                <div class="code-block">:root {
+    --primary-color: #2563eb;      /* Main blue */
+    --secondary-color: #64748b;    /* Gray */
+    --success-color: #10b981;      /* Green */
+    --warning-color: #f59e0b;      /* Orange */
+    --danger-color: #ef4444;       /* Red */
+}</div>
+
+                <h3>Update User Information</h3>
+                <p>Edit the user profile in the header:</p>
+                <div class="code-block">&lt;div class="user-info"&gt;
+    &lt;p class="user-name"&gt;Your Name&lt;/p&gt;
+    &lt;p class="user-role"&gt;Your Role&lt;/p&gt;
+&lt;/div&gt;</div>
+            </div>
+
+            <!-- Backend Integration -->
+            <div class="section">
+                <h2>🔗 Connecting to a Backend API</h2>
+                <p>The system is currently using mock data. To connect with a real backend:</p>
+
+                <h3>Step 1: Update API Endpoints</h3>
+                <p>Modify the <span class="highlight">ERPDataManager</span> class in assets/js/app.js:</p>
+                <div class="code-block">async addProduct(product) {
+    const response = await fetch('/api/products', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(product)
+    });
+    return await response.json();
+}</div>
+
+                <h3>Step 2: Add Authentication</h3>
+                <p>Include JWT tokens in your API calls:</p>
+                <div class="code-block">const headers = {
+    'Content-Type': 'application/json',
+    'Authorization': `Bearer ${token}`
+};</div>
+
+                <h3>Step 3: Test the Connection</h3>
+                <p>Check your browser's developer console (F12) for any errors during API calls</p>
+            </div>
+
+            <!-- System Requirements -->
+            <div class="section">
+                <h2>💻 System Requirements</h2>
+                <ul>
+                    <li><strong>Browser:</strong> Chrome, Firefox, Safari, or Edge (latest versions)</li>
+                    <li><strong>Screen Resolution:</strong> Minimum 768px width (responsive design)</li>
+                    <li><strong>JavaScript:</strong> Must be enabled</li>
+                    <li><strong>Internet:</strong> Optional (works offline)</li>
+                    <li><strong>Dependencies:</strong> None (purely HTML/CSS/JS)</li>
+                </ul>
+            </div>
+
+            <!-- Troubleshooting -->
+            <div class="section">
+                <h2>🔧 Troubleshooting</h2>
+
+                <h3>Page not loading?</h3>
+                <ul>
+                    <li>Ensure all files are in the correct directory structure</li>
+                    <li>Check that index.html is in the frontend folder</li>
+                    <li>Use a local server instead of opening file directly</li>
+                </ul>
+
+                <h3>Charts not showing?</h3>
+                <ul>
+                    <li>Check if browser supports HTML5 Canvas</li>
+                    <li>Open developer console (F12) to see errors</li>
+                    <li>Ensure JavaScript is enabled</li>
+                </ul>
+
+                <h3>Mobile menu not working?</h3>
+                <ul>
+                    <li>Refresh the page</li>
+                    <li>Clear browser cache</li>
+                    <li>Try a different browser</li>
+                </ul>
+
+                <h3>Modals not appearing?</h3>
+                <ul>
+                    <li>Check browser console for JavaScript errors</li>
+                    <li>Ensure CSS file is loaded properly</li>
+                    <li>Try clearing browser cache and reloading</li>
+                </ul>
+            </div>
+
+            <!-- Next Steps -->
+            <div class="section">
+                <h2>📚 Next Steps</h2>
+                <ul>
+                    <li>Read the full README.md for detailed documentation</li>
+                    <li>Customize the system to match your business</li>
+                    <li>Set up your backend API server</li>
+                    <li>Add user authentication and login page</li>
+                    <li>Deploy to your web server or cloud platform</li>
+                    <li>Train your team on how to use the system</li>
+                </ul>
+            </div>
+
+            <!-- Support & Resources -->
+            <div class="section">
+                <h2>🆘 Support & Resources</h2>
+                <ul>
+                    <li>Check README.md for comprehensive documentation</li>
+                    <li>Review inline code comments for functionality details</li>
+                    <li>Explore browser developer tools (F12) for debugging</li>
+                    <li>Test features with sample data before going live</li>
+                    <li>Keep backups of your configuration and data</li>
+                </ul>
+            </div>
+
+            <center>
+                <a href="index.html" class="button">→ Open Main Application</a>
+            </center>
+        </div>
+
+        <footer>
+            <p><strong>DCPE ERP Solutions v1.0.0</strong></p>
+            <p>Created on April 11, 2026 | A complete business management system</p>
+        </footer>
+    </div>
+</body>
+</html>
